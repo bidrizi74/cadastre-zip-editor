@@ -1,0 +1,11 @@
+Version 1.1.0
+
+- ZIP cadastre editing
+- Session support
+- Validation system
+- External import
+- Vertex/segment report
+- Automatic numbering
+- Feedback integration
+- elab.xml generation
+- MakEdit compatibility improvements
